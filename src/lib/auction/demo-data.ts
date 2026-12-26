@@ -59,7 +59,13 @@ export const DEMO_AUCTIONS: DemoAuction[] = [
     endsInHours: 3,
     status: "ACTIVE",
     bids: [
-      { id: "b1", bidderName: "Ananya S.", amount: 25500, createdAt: "12 mins ago", isProxyAutoBid: true },
+      {
+        id: "b1",
+        bidderName: "Ananya S.",
+        amount: 25500,
+        createdAt: "12 mins ago",
+        isProxyAutoBid: true,
+      },
       { id: "b2", bidderName: "Rohan K.", amount: 24500, createdAt: "18 mins ago" },
       { id: "b3", bidderName: "Vikram M.", amount: 22000, createdAt: "1 hr ago" },
     ],
@@ -155,9 +161,7 @@ export const DEMO_AUCTIONS: DemoAuction[] = [
     bidCount: 4,
     endsInHours: 20,
     status: "ACTIVE",
-    bids: [
-      { id: "b10", bidderName: "Priya N.", amount: 23500, createdAt: "1 hr ago" },
-    ],
+    bids: [{ id: "b10", bidderName: "Priya N.", amount: 23500, createdAt: "1 hr ago" }],
   },
   {
     id: "lot-6",
@@ -178,9 +182,7 @@ export const DEMO_AUCTIONS: DemoAuction[] = [
     bidCount: 3,
     endsInHours: 36,
     status: "ACTIVE",
-    bids: [
-      { id: "b11", bidderName: "Devika R.", amount: 19000, createdAt: "4 hrs ago" },
-    ],
+    bids: [{ id: "b11", bidderName: "Devika R.", amount: 19000, createdAt: "4 hrs ago" }],
   },
   {
     id: "lot-7",
@@ -201,9 +203,7 @@ export const DEMO_AUCTIONS: DemoAuction[] = [
     bidCount: 8,
     endsInHours: 9,
     status: "ACTIVE",
-    bids: [
-      { id: "b12", bidderName: "Karan T.", amount: 28000, createdAt: "32 mins ago" },
-    ],
+    bids: [{ id: "b12", bidderName: "Karan T.", amount: 28000, createdAt: "32 mins ago" }],
   },
   {
     id: "lot-8",
@@ -224,9 +224,7 @@ export const DEMO_AUCTIONS: DemoAuction[] = [
     bidCount: 5,
     endsInHours: 28,
     status: "ACTIVE",
-    bids: [
-      { id: "b13", bidderName: "Rohan K.", amount: 26000, createdAt: "2 hrs ago" },
-    ],
+    bids: [{ id: "b13", bidderName: "Rohan K.", amount: 26000, createdAt: "2 hrs ago" }],
   },
 ];
 

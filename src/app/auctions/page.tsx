@@ -67,9 +67,7 @@ export default async function AuctionsPage({ searchParams }: AuctionsPageProps) 
 
       {filteredLots.length === 0 ? (
         <div className="mt-10 rounded-xl border border-stone-200 bg-white p-10 text-center">
-          <p className="text-sm font-medium text-stone-900">
-            No active lots in this category yet.
-          </p>
+          <p className="text-sm font-medium text-stone-900">No active lots in this category yet.</p>
           <Link href="/auctions" className="mt-3 inline-block text-xs font-medium text-amber-800">
             Reset filter
           </Link>

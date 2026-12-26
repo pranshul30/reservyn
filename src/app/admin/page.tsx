@@ -44,7 +44,10 @@ export default function AdminModerationPage() {
         </div>
       </div>
 
-      <section aria-label="Reported lots queue" className="mt-8 rounded-xl border border-stone-200 bg-white p-6">
+      <section
+        aria-label="Reported lots queue"
+        className="mt-8 rounded-xl border border-stone-200 bg-white p-6"
+      >
         <h2 className="flex items-center gap-2 text-sm font-semibold text-stone-900">
           <AlertTriangle className="h-4 w-4 text-amber-700" aria-hidden="true" />
           Reported Lots Queue
@@ -67,15 +70,18 @@ export default function AdminModerationPage() {
         </div>
       </section>
 
-      <section aria-label="Audit log summary" className="mt-6 rounded-xl border border-stone-200 bg-white p-6">
+      <section
+        aria-label="Audit log summary"
+        className="mt-6 rounded-xl border border-stone-200 bg-white p-6"
+      >
         <h2 className="flex items-center gap-2 text-sm font-semibold text-stone-900">
           <FileText className="h-4 w-4 text-stone-700" aria-hidden="true" />
           Audit Log Schema Ready
         </h2>
         <p className="mt-2 text-xs leading-relaxed text-stone-600">
-          All critical actions (bid placement, anti-sniping extensions, auction closing, and
-          dispute state changes) map to the <code>AuditLog</code> model in{" "}
-          <code>prisma/schema.prisma</code>.
+          All critical actions (bid placement, anti-sniping extensions, auction closing, and dispute
+          state changes) map to the <code>AuditLog</code> model in <code>prisma/schema.prisma</code>
+          .
         </p>
       </section>
     </div>

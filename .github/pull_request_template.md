@@ -22,6 +22,7 @@ Please select where AI tools were used in this PR:
 - [ ] Documentation / copy
 
 If AI was used, confirm below:
+
 - [ ] I have read, understood, and manually verified all AI-assisted changes and tests.
 
 ## Checklist

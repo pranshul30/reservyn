@@ -2,7 +2,8 @@
  * Integration-ready shipping & courier tracking module (Phase 2).
  */
 
-export type ShipmentStage = "LABEL_CREATED" | "PICKED_UP" | "IN_TRANSIT" | "OUT_FOR_DELIVERY" | "DELIVERED";
+export type ShipmentStage =
+  "LABEL_CREATED" | "PICKED_UP" | "IN_TRANSIT" | "OUT_FOR_DELIVERY" | "DELIVERED";
 
 export interface ShipmentStatus {
   trackingNumber: string;

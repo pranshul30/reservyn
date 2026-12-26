@@ -4,9 +4,7 @@ import { AuctionCard } from "@/components/AuctionCard";
 import { DEMO_AUCTIONS, DEMO_CATEGORIES } from "@/lib/auction/demo-data";
 
 export default function HomePage() {
-  const endingSoon = [...DEMO_AUCTIONS]
-    .sort((a, b) => a.endsInHours - b.endsInHours)
-    .slice(0, 4);
+  const endingSoon = [...DEMO_AUCTIONS].sort((a, b) => a.endsInHours - b.endsInHours).slice(0, 4);
 
   return (
     <div className="pb-16">
@@ -46,10 +44,16 @@ export default function HomePage() {
       </section>
 
       {/* Ending Soon */}
-      <section aria-labelledby="ending-soon-heading" className="mx-auto max-w-6xl px-4 pt-12 sm:px-6">
+      <section
+        aria-labelledby="ending-soon-heading"
+        className="mx-auto max-w-6xl px-4 pt-12 sm:px-6"
+      >
         <div className="flex items-end justify-between gap-4">
           <div>
-            <h2 id="ending-soon-heading" className="text-xl font-semibold text-stone-950 sm:text-2xl">
+            <h2
+              id="ending-soon-heading"
+              className="text-xl font-semibold text-stone-950 sm:text-2xl"
+            >
               Ending Soon
             </h2>
             <p className="mt-1 text-sm text-stone-600">
@@ -72,7 +76,10 @@ export default function HomePage() {
       </section>
 
       {/* Categories */}
-      <section aria-labelledby="categories-heading" className="mx-auto max-w-6xl px-4 pt-14 sm:px-6">
+      <section
+        aria-labelledby="categories-heading"
+        className="mx-auto max-w-6xl px-4 pt-14 sm:px-6"
+      >
         <h2 id="categories-heading" className="text-xl font-semibold text-stone-950 sm:text-2xl">
           Browse by Category
         </h2>
@@ -95,9 +102,15 @@ export default function HomePage() {
       </section>
 
       {/* How It Works */}
-      <section aria-labelledby="how-it-works-heading" className="mx-auto max-w-6xl px-4 pt-14 sm:px-6">
+      <section
+        aria-labelledby="how-it-works-heading"
+        className="mx-auto max-w-6xl px-4 pt-14 sm:px-6"
+      >
         <div className="rounded-2xl border border-stone-200 bg-white p-6 sm:p-10">
-          <h2 id="how-it-works-heading" className="text-xl font-semibold text-stone-950 sm:text-2xl">
+          <h2
+            id="how-it-works-heading"
+            className="text-xl font-semibold text-stone-950 sm:text-2xl"
+          >
             How Reservyn Works
           </h2>
           <div className="mt-6 grid gap-6 md:grid-cols-3">
@@ -149,9 +162,9 @@ export default function HomePage() {
               Built for fair price discovery and zero guesswork
             </h2>
             <p className="mt-2 text-sm leading-relaxed text-stone-300">
-              Every lot records reserve status, immutable bid audit logs, seller verification
-              flags, and dispute workflows. Payment and shipping adapters are cleanly isolated for
-              Phase 2 gateway integration.
+              Every lot records reserve status, immutable bid audit logs, seller verification flags,
+              and dispute workflows. Payment and shipping adapters are cleanly isolated for Phase 2
+              gateway integration.
             </p>
           </div>
           <div className="flex shrink-0 items-center gap-2 rounded-lg border border-stone-700 bg-stone-800 px-4 py-3 text-xs text-stone-200">

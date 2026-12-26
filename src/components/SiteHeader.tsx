@@ -72,7 +72,10 @@ export function SiteHeader() {
         <Link href="/watchlist" className="px-2 py-1 hover:text-stone-950">
           Watchlist
         </Link>
-        <Link href="/admin" className="inline-flex items-center gap-1 px-2 py-1 hover:text-stone-950">
+        <Link
+          href="/admin"
+          className="inline-flex items-center gap-1 px-2 py-1 hover:text-stone-950"
+        >
           <ShieldCheck className="h-3.5 w-3.5" aria-hidden="true" />
           <span>Admin</span>
         </Link>

@@ -32,8 +32,8 @@ export default function SellPage() {
             Draft Lot Prepared (Demo)
           </div>
           <p className="mt-2 text-sm text-emerald-900">
-            In Phase 2, submitting this form will persist the lot to PostgreSQL via Prisma and
-            queue it for moderation review.
+            In Phase 2, submitting this form will persist the lot to PostgreSQL via Prisma and queue
+            it for moderation review.
           </p>
           <button
             type="button"

@@ -8,8 +8,7 @@ interface AuctionCardProps {
 }
 
 export function AuctionCard({ auction }: AuctionCardProps) {
-  const reserveMet =
-    auction.reservePrice === null || auction.currentPrice >= auction.reservePrice;
+  const reserveMet = auction.reservePrice === null || auction.currentPrice >= auction.reservePrice;
 
   return (
     <article className="group flex flex-col justify-between rounded-xl border border-stone-200 bg-white p-5 transition hover:border-stone-400 hover:shadow-sm">

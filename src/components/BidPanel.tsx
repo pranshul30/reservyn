@@ -2,12 +2,7 @@
 
 import { useState } from "react";
 import { ShieldCheck, Sparkles } from "lucide-react";
-import {
-  applyProxyBid,
-  formatINR,
-  getBidIncrement,
-  validateBid,
-} from "@/lib/auction/engine";
+import { applyProxyBid, formatINR, getBidIncrement, validateBid } from "@/lib/auction/engine";
 import { DemoBid } from "@/lib/auction/demo-data";
 
 interface BidPanelProps {
@@ -96,9 +91,7 @@ export function BidPanel({
           <div className="text-right">
             <span
               className={`inline-flex items-center gap-1 rounded-full px-2.5 py-1 text-xs font-medium ${
-                reserveMet
-                  ? "bg-emerald-50 text-emerald-800"
-                  : "bg-amber-50 text-amber-800"
+                reserveMet ? "bg-emerald-50 text-emerald-800" : "bg-amber-50 text-amber-800"
               }`}
             >
               <ShieldCheck className="h-3.5 w-3.5" aria-hidden="true" />
