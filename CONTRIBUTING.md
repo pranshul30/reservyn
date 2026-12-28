@@ -17,10 +17,70 @@ Please read our [Code of Conduct](./CODE_OF_CONDUCT.md) before participating.
 
 1. Fork the repository to your GitHub account.
 2. Clone your fork locally and create a feature branch from `main`.
-3. Follow the local setup steps in [README.md](./README.md).
+3. Set up the project locally using the [Local Setup](#local-setup) steps below.
 4. Make your changes and add or update tests.
 5. Run lint, typecheck, and tests locally.
 6. Open a Pull Request referencing the issue number (for example, `Fixes #12`).
+
+## Local Setup
+
+### Prerequisites
+
+- Node.js 20+
+- npm 10+
+- Docker Desktop (optional for the initial UI/test demo, required for PostgreSQL seeding)
+
+### Steps
+
+1. Install dependencies:
+
+   ```bash
+   npm install
+   ```
+
+2. Create your local environment file:
+
+   ```bash
+   cp .env.example .env
+   ```
+
+   On Windows PowerShell:
+
+   ```powershell
+   Copy-Item .env.example .env
+   ```
+
+   Redis is optional and can remain empty in `.env` for local development.
+
+3. Generate the Prisma client:
+
+   ```bash
+   npm run db:generate
+   ```
+
+4. _(Optional - for database-backed work)_ Start PostgreSQL, push the schema, and seed demo data:
+
+   ```bash
+   docker compose up -d
+   npm run db:push
+   npm run db:seed
+   ```
+
+5. Start the development server:
+
+   ```bash
+   npm run dev
+   ```
+
+6. Verify your changes before opening a PR:
+
+   ```bash
+   npm run lint
+   npm run format:check
+   npm run typecheck
+   npm run test:run
+   npm run build
+   ```
 
 ## Branch Naming
 
