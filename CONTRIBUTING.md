@@ -110,11 +110,19 @@ When you open a Pull Request on GitHub, the [PR template](./.github/pull_request
 
 - [ ] Your branch is up to date with `main`.
 - [ ] `npm run lint` passes with zero errors.
+- [ ] `npm run format:check` passes.
 - [ ] `npm run typecheck` passes with zero errors.
 - [ ] `npm run test:run` passes all unit tests.
 - [ ] `npm run build` succeeds.
 - [ ] UI changes are mobile-first, keyboard accessible, and avoid em dashes in user-facing copy.
 - [ ] Screenshots or screen recordings are attached for UI changes.
+
+## AI Usage and PR Quality Policy
+
+AI tools are welcome here as a coding or research aid, as long as you understand every line you submit and verify it locally.
+
+- **No unsolicited or spam PRs**: Opening bulk or AI-generated PRs without issue assignment, without reading the codebase, or without meaningful manual review is strongly discouraged.
+- Unassigned PRs, off-topic PRs, or low-effort spam submitted purely for program points will be closed without merging, and repeated spam may result in a repository block.
 
 ## Testing Requirements
 
